@@ -1,7 +1,7 @@
 
 
 # COMP 484 Project 3
-This programming project was part of the COMP 484 Project 4 assignment. 
+This programming project was part of the COMP 484 Project 3 assignment. Here, I implemented a WPC page to count typing speed.
 
 ## Live Demo
 
