@@ -81,7 +81,7 @@ testArea.addEventListener("input", () => {
 });
 
 
-// Start the timer:
+// Start the timer: -----------------------------------------------------------------------------
 
 testArea.addEventListener("input", () => { //this event listener starts the timer when the typing starts
      if (timerBool){ 
@@ -94,7 +94,7 @@ testArea.addEventListener("input", () => { //this event listener starts the time
     interval = setInterval(() => {
         elapsedMilliseconds = performance.now() - startTime;
         theTimer.textContent = formatTime(elapsedMilliseconds);
-    }, 10);
+    }, 10); // Update the timer every 10 milliseconds
 });
 
 testArea.addEventListener("input", () => {
@@ -140,7 +140,7 @@ function reset() {
     clearInterval(interval); // Clear the timer interval
 }
 
-//Gross WPM: `(Total Characters / 5) / (Total Seconds / 60)` for typing speed tests. 
+//Gross WPM: `(Total Characters / 5) / (Total Seconds / 60)` for typing speed tests. -------------------------------------------------------------------
 function calculateWPM() {
     const typedText = testArea.value;
     const totalCharacters = typedText.length;
