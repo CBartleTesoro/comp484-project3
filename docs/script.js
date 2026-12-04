@@ -99,6 +99,8 @@ testArea.addEventListener("input", () => { //this event listener starts the time
     }, 10); // Update the timer every 10 milliseconds
 });
 
+
+// Check if the user has finished typing the text correctly 
 testArea.addEventListener("input", () => {
      if (testArea.value === originText.textContent) {
         stopTimer(); // Stop the timer when the user finishes typing the text
@@ -107,8 +109,8 @@ testArea.addEventListener("input", () => {
         calculateWPM(); // Calculate the words per minute
         calculateErrors(); // Calculate the number of errors
         testWrapper.style.borderColor = "green"; // Change the border color to green to indicate completion as indicated in the instructions.
+        calculateTop3Scores(); // Calculate the top 3 scores after the test is completed
     }
-    calculateTop3Scores(); // Calculate the top 3 scores after the test is completed
 });
 //To prevent copy pasting the test text.
 testArea.addEventListener("paste", (event) => {
