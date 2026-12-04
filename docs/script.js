@@ -94,6 +94,8 @@ testArea.addEventListener("input", () => { //this event listener starts the time
     interval = setInterval(() => {
         elapsedMilliseconds = performance.now() - startTime;
         theTimer.textContent = formatTime(elapsedMilliseconds);
+        calculateWPM(); //So it updates the WPM as its being typed. 
+        calculateErrors(); //So it updates the error count as its being typed.
     }, 10); // Update the timer every 10 milliseconds
 });
 
@@ -108,6 +110,11 @@ testArea.addEventListener("input", () => {
     }
     calculateTop3Scores(); // Calculate the top 3 scores after the test is completed
 });
+//To prevent copy pasting the test text.
+testArea.addEventListener("paste", (event) => {
+    event.preventDefault();
+});
+
 // Stop timer
 function stopTimer() {
     elapsedMilliseconds = performance.now() - startTime;
