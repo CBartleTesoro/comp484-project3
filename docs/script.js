@@ -77,7 +77,7 @@ testArea.addEventListener("input", () => {
         }
     }
 
-    testWrapper.style.borderColor = hasError ? "red" : "blue";
+    testWrapper.style.borderColor = hasError ? "red" : "blue"; //Changes the border color red if error, blue if so far correct. Color Green(finished) is changed in a different event listerner once the test is complete.
 });
 
 
